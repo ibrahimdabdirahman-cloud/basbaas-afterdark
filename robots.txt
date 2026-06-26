@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basbaas-afterdark.vercel.app/sitemap.xml
